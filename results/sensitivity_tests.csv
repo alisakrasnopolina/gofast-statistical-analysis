@@ -1,0 +1,7 @@
+analysis,hypothesis,p_value,reject_h0
+one_mean_per_user,duration,6.557938251585642e-33,True
+one_mean_per_user,revenue_active_month,4.443351502533451e-37,True
+one_mean_per_user,distance_greater_3130,0.9275041260050894,False
+exclude_duration_below_one_minute,duration,1.6162210195311343e-29,True
+exclude_duration_below_one_minute,revenue_active_month,2.497024287285835e-38,True
+exclude_duration_below_one_minute,distance_greater_3130,0.9195368847849785,False

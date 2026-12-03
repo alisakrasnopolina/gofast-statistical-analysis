@@ -1,0 +1,4 @@
+hypothesis,statistic,p_value,reject_h0
+duration_ultra_greater,12.683043751946238,5.6757813771291295e-37,True
+distance_ultra_greater_3130,-1.402123166869486,0.9195368847849785,False
+monthly_revenue_ultra_greater,13.201754888325674,8.874140893976886e-40,True
